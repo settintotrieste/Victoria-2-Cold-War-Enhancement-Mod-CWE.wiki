@@ -52,6 +52,9 @@ New World Order Start Date 1992
 Future of the Mod:
 
 Possible future additions:
+
 Nuclear War (DONE)
+
 Space Race (DONE)
+
 United Nations intervention (DONE)
