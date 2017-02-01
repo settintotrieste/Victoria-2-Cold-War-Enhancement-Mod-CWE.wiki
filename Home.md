@@ -10,18 +10,31 @@ A short summary of the mod:
 A revised version of the NWO mod to enhance and polish the overall Cold War era gameplay.
 
 The changes include:
+
 1. A rework of the in-game economy to enhance stability and allow smaller nations to possess more reasonable industrial scores.
+
 2. Revised decolonisation chains for more dynamism and historical accuracy.
+
 3. Additions of dynamic international institutions to more accurately simulate the post WW2 world.
+
 4. Revision of country names and flags to be more in line with historical ones.
+
 5. Additions of 2 new government types, Dominion Government & Special Administrative Region to enhance flavour.
+
 6. Revised the current ideologies into more functional groups (Right, Left, Centre, Centre Right, Populist & Nationalists) to allow for more dynamic and accurate voting to ruling party trends.
+
 7. Greater probability of revolutions in unstable countries.
+
 8. Review of prestige allocation to each country to better reflect both their soft power and hard power as a whole.
+
 9. Graphical updates.
+
 10. Reworked many of the Cold War features.
+
 11. Reverted back to the old state configuration.
+
 12. Accurate simulation of a Bipolar Cold War world
+
 13. A lot of other fixes and minor additions.
 
 Due to the increasingly complicated nature of the mechanics introduced into the mod, crashes are to be expected from time to time. While I will try to fix as many as I can, there is no gurantee that I can fix them all.
