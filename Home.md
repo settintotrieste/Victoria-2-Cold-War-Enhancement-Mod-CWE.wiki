@@ -9,13 +9,9 @@ CWE brings Victoria 2 into the Cold War era and beyond. This is the ultimate Col
 
 Creator: settintotrieste
 
-**Major contributors:**
+Major contributors: ChrisFox, TheRop, Pippo_Franchino, ARR8, echasovikov, LooseTongue, Yard1, HKKNNTT, Etaglibash, Radical-Rust, arandomperson5000, LaTueur, JohnLockers, KeyboardMonkey95, RyongJin
 
-ChrisFox, TheRop, Pippo_Franchino, ARR8, echasovikov, LooseTongue, Yard1, HKKNNTT, Etaglibash, Radical-Rust, arandomperson5000, LaTueur, JohnLockers, KeyboardMonkey95, RyongJin
-
-**With special thanks to:**
-
-simsulla, HPM and the Modern Age Mod team
+With special thanks to: simsulla, HPM and the Modern Age Mod team
 
 **Start dates avaliable in CWE:**
 
